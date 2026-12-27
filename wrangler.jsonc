@@ -1,0 +1,15 @@
+// A site published from Savoir (README.md).
+{
+  "name": "savoir-site",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-12-01",
+  // Built already. In a folder of its own: Wrangler takes the modules beside it too.
+  "no_bundle": true,
+  "assets": {
+    // The stylesheet, the typeface and the icons.
+    "directory": "assets",
+    "binding": "ASSETS",
+  },
+  // SITE, the one setting, is not here: it is a secret of the Worker, so that
+  // a deployment never replaces it.
+}

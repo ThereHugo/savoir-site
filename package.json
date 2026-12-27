@@ -1,0 +1,20 @@
+{
+  "name": "savoir-site",
+  "private": true,
+  "description": "A site published from Savoir, served by a Worker of your own.",
+  "license": "MIT OR Apache-2.0",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "4.177.0"
+  },
+  "cloudflare": {
+    "bindings": {
+      "SITE": {
+        "description": "The address of your site, as Savoir shows it once a page is published: `at://did:plc:…/ink.savoir.site/…`"
+      }
+    }
+  }
+}
